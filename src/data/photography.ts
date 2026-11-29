@@ -2,54 +2,6 @@ import type { PhotographyCategory } from "./types";
 
 export const photographyCategories: PhotographyCategory[] = [
   {
-    id: "photo-ecommerce",
-    label: "Ecommerce",
-    items: [
-      {
-        id: "photo-ecommerce-1",
-        label: "Ecommerce",
-        image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053621/Eurostil_2_iwkktn.jpg",
-        alt: "Eurostil ecommerce",
-      },
-      {
-        id: "photo-ecommerce-2",
-        label: "Ecommerce",
-        image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053619/Eurostil_foto_ecommerce_aqeapo.jpg",
-        alt: "Tupper ecommerce",
-      },
-      {
-        id: "photo-ecommerce-3",
-        label: "Ecommerce",
-        image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053617/1246134_1_iqnewy.jpg",
-        alt: "Producto ecommerce",
-      },
-      {
-        id: "photo-ecommerce-4",
-        label: "Ecommerce",
-        image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053615/Drechsler-Consul2_oxmxju.jpg",
-        alt: "Drechsler Consul",
-      },
-      {
-        id: "photo-ecommerce-5",
-        label: "Ecommerce",
-        image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053613/1231222_2_fugaaz.jpg",
-        alt: "Producto ecommerce",
-      },
-      {
-        id: "photo-ecommerce-6",
-        label: "Ecommerce",
-        image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053611/2292020201_1_kwxctq.jpg",
-        alt: "Producto ecommerce",
-      },
-    ],
-  },
-  {
     id: "photo-lifestyle",
     label: "Lifestyle",
     items: [
@@ -98,50 +50,50 @@ export const photographyCategories: PhotographyCategory[] = [
     ],
   },
   {
-    id: "photo-campaigns",
-    label: "Campañas",
+    id: "photo-ecommerce",
+    label: "Ecommerce",
     items: [
       {
-        id: "photo-campaigns-1",
-        label: "Campañas",
+        id: "photo-ecommerce-1",
+        label: "Ecommerce",
         image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053533/Coleccion_Helen_5_mn3etd.jpg",
-        alt: "Colección Helen",
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053621/Eurostil_2_iwkktn.jpg",
+        alt: "Eurostil ecommerce",
       },
       {
-        id: "photo-campaigns-2",
-        label: "Campañas",
+        id: "photo-ecommerce-2",
+        label: "Ecommerce",
         image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053530/Ibicraft_Campa%C3%B1a_agendas_2027_2_cqtgi5.jpg",
-        alt: "Ibicraft Campaña agendas 2027",
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053619/Eurostil_foto_ecommerce_aqeapo.jpg",
+        alt: "Tupper ecommerce",
       },
       {
-        id: "photo-campaigns-3",
-        label: "Campañas",
+        id: "photo-ecommerce-3",
+        label: "Ecommerce",
         image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053529/Fiori_di_Casa_041_f3ek7e.jpg",
-        alt: "Fiori di Casa",
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053617/1246134_1_iqnewy.jpg",
+        alt: "Producto ecommerce",
       },
       {
-        id: "photo-campaigns-4",
-        label: "Campañas",
+        id: "photo-ecommerce-4",
+        label: "Ecommerce",
         image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053527/Ibicraft_Campa%C3%B1a_agendas_2027_3_eaqo1r.jpg",
-        alt: "Ibicraft Campaña agendas 2027",
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053615/Drechsler-Consul2_oxmxju.jpg",
+        alt: "Drechsler Consul",
       },
       {
-        id: "photo-campaigns-5",
-        label: "Campañas",
+        id: "photo-ecommerce-5",
+        label: "Ecommerce",
         image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053526/Mooving_BTS_2026_16_snmxna.jpg",
-        alt: "Mooving BTS 2026",
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053613/1231222_2_fugaaz.jpg",
+        alt: "Producto ecommerce",
       },
       {
-        id: "photo-campaigns-6",
-        label: "Campañas",
+        id: "photo-ecommerce-6",
+        label: "Ecommerce",
         image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053457/Mooving_BTS_2026_22_oi21ue.jpg",
-        alt: "Mooving BTS 2026",
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053611/2292020201_1_kwxctq.jpg",
+        alt: "Producto ecommerce",
       },
     ],
   },
@@ -190,6 +142,54 @@ export const photographyCategories: PhotographyCategory[] = [
         image:
           "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053318/Estuche_lentes_1_vpklcl.jpg",
         alt: "Estuche de lentes",
+      },
+    ],
+  },
+  {
+    id: "photo-campaigns",
+    label: "Campañas",
+    items: [
+      {
+        id: "photo-campaigns-1",
+        label: "Campañas",
+        image:
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053533/Coleccion_Helen_5_mn3etd.jpg",
+        alt: "Colección Helen",
+      },
+      {
+        id: "photo-campaigns-2",
+        label: "Campañas",
+        image:
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053530/Ibicraft_Campa%C3%B1a_agendas_2027_2_cqtgi5.jpg",
+        alt: "Ibicraft Campaña agendas 2027",
+      },
+      {
+        id: "photo-campaigns-3",
+        label: "Campañas",
+        image:
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053529/Fiori_di_Casa_041_f3ek7e.jpg",
+        alt: "Fiori di Casa",
+      },
+      {
+        id: "photo-campaigns-4",
+        label: "Campañas",
+        image:
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053527/Ibicraft_Campa%C3%B1a_agendas_2027_3_eaqo1r.jpg",
+        alt: "Ibicraft Campaña agendas 2027",
+      },
+      {
+        id: "photo-campaigns-5",
+        label: "Campañas",
+        image:
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053526/Mooving_BTS_2026_16_snmxna.jpg",
+        alt: "Mooving BTS 2026",
+      },
+      {
+        id: "photo-campaigns-6",
+        label: "Campañas",
+        image:
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053457/Mooving_BTS_2026_22_oi21ue.jpg",
+        alt: "Mooving BTS 2026",
       },
     ],
   },
