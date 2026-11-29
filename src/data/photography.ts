@@ -1,54 +1,6 @@
 import type { PhotographyCategory } from "./types";
 
-export const photographyCategories: PhotographyCategory[] = [
-  {
-    id: "photo-lifestyle",
-    label: "Lifestyle",
-    items: [
-      {
-        id: "photo-lifestyle-1",
-        label: "Lifestyle",
-        image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053398/Matero_situacion_1_tai6z8.jpg",
-        alt: "Matero situación",
-      },
-      {
-        id: "photo-lifestyle-2",
-        label: "Lifestyle",
-        image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053396/Citric_02_Lifestyle_kigeeh.jpg",
-        alt: "Citric Lifestyle",
-      },
-      {
-        id: "photo-lifestyle-3",
-        label: "Lifestyle",
-        image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053395/Ibi_03_Lifestyle_tieypd.jpg",
-        alt: "Ibi Lifestyle",
-      },
-      {
-        id: "photo-lifestyle-4",
-        label: "Lifestyle",
-        image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053380/Citric_03_Lifestyle_mqxrbx.jpg",
-        alt: "Citric Lifestyle",
-      },
-      {
-        id: "photo-lifestyle-5",
-        label: "Lifestyle",
-        image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053379/Citric_04_Lifestyle_vz4u4p.jpg",
-        alt: "Citric Lifestyle",
-      },
-      {
-        id: "photo-lifestyle-6",
-        label: "Lifestyle",
-        image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053378/Ibicraft_Lifestyle_o5uilu.jpg",
-        alt: "Ibicraft Lifestyle",
-      },
-    ],
-  },
+const rawPhotographyCategories: PhotographyCategory[] = [
   {
     id: "photo-ecommerce",
     label: "Ecommerce",
@@ -98,50 +50,50 @@ export const photographyCategories: PhotographyCategory[] = [
     ],
   },
   {
-    id: "photo-social",
-    label: "Redes sociales",
+    id: "photo-lifestyle",
+    label: "Lifestyle",
     items: [
       {
-        id: "photo-social-1",
-        label: "Redes sociales",
+        id: "photo-lifestyle-1",
+        label: "Lifestyle",
         image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053368/Stich_5_ifktjp.jpg",
-        alt: "Stich",
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053398/Matero_situacion_1_tai6z8.jpg",
+        alt: "Matero situación",
       },
       {
-        id: "photo-social-2",
-        label: "Redes sociales",
+        id: "photo-lifestyle-2",
+        label: "Lifestyle",
         image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053366/Big_Life_Punchy_3_4.5_jllzun.jpg",
-        alt: "Big Life Punchy",
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053396/Citric_02_Lifestyle_kigeeh.jpg",
+        alt: "Citric Lifestyle",
       },
       {
-        id: "photo-social-3",
-        label: "Redes sociales",
+        id: "photo-lifestyle-3",
+        label: "Lifestyle",
         image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053365/REMERA_1_wjevhy.jpg",
-        alt: "Remera",
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053395/Ibi_03_Lifestyle_tieypd.jpg",
+        alt: "Ibi Lifestyle",
       },
       {
-        id: "photo-social-4",
-        label: "Redes sociales",
+        id: "photo-lifestyle-4",
+        label: "Lifestyle",
         image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053319/Big_Life_Deco_1_4.5_al17ao.jpg",
-        alt: "Big Life Deco",
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053380/Citric_03_Lifestyle_mqxrbx.jpg",
+        alt: "Citric Lifestyle",
       },
       {
-        id: "photo-social-5",
-        label: "Redes sociales",
+        id: "photo-lifestyle-5",
+        label: "Lifestyle",
         image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053319/Window_art_2_pgonm1.jpg",
-        alt: "Window art",
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053379/Citric_04_Lifestyle_vz4u4p.jpg",
+        alt: "Citric Lifestyle",
       },
       {
-        id: "photo-social-6",
-        label: "Redes sociales",
+        id: "photo-lifestyle-6",
+        label: "Lifestyle",
         image:
-          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053318/Estuche_lentes_1_vpklcl.jpg",
-        alt: "Estuche de lentes",
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053378/Ibicraft_Lifestyle_o5uilu.jpg",
+        alt: "Ibicraft Lifestyle",
       },
     ],
   },
@@ -193,4 +145,68 @@ export const photographyCategories: PhotographyCategory[] = [
       },
     ],
   },
+  {
+    id: "photo-social",
+    label: "Redes sociales",
+    items: [
+      {
+        id: "photo-social-1",
+        label: "Redes sociales",
+        image:
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053368/Stich_5_ifktjp.jpg",
+        alt: "Stich",
+      },
+      {
+        id: "photo-social-2",
+        label: "Redes sociales",
+        image:
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053366/Big_Life_Punchy_3_4.5_jllzun.jpg",
+        alt: "Big Life Punchy",
+      },
+      {
+        id: "photo-social-3",
+        label: "Redes sociales",
+        image:
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053365/REMERA_1_wjevhy.jpg",
+        alt: "Remera",
+      },
+      {
+        id: "photo-social-4",
+        label: "Redes sociales",
+        image:
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053319/Big_Life_Deco_1_4.5_al17ao.jpg",
+        alt: "Big Life Deco",
+      },
+      {
+        id: "photo-social-5",
+        label: "Redes sociales",
+        image:
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053319/Window_art_2_pgonm1.jpg",
+        alt: "Window art",
+      },
+      {
+        id: "photo-social-6",
+        label: "Redes sociales",
+        image:
+          "https://res.cloudinary.com/dry6jcgfn/image/upload/v1789053318/Estuche_lentes_1_vpklcl.jpg",
+        alt: "Estuche de lentes",
+      },
+    ],
+  },
+];
+
+const categoryOrder: readonly string[] = [
+  "photo-lifestyle",
+  "photo-ecommerce",
+  "photo-social",
+  "photo-campaigns",
+];
+
+export const photographyCategories: PhotographyCategory[] = [
+  ...categoryOrder.flatMap((id) =>
+    rawPhotographyCategories.filter((category) => category.id === id),
+  ),
+  ...rawPhotographyCategories.filter(
+    (category) => !categoryOrder.includes(category.id),
+  ),
 ];
