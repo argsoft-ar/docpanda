@@ -1,6 +1,6 @@
 import type { PhotographyCategory } from "./types";
 
-export const photographyCategories: PhotographyCategory[] = [
+const rawPhotographyCategories: PhotographyCategory[] = [
   {
     id: "photo-ecommerce",
     label: "Ecommerce",
@@ -193,4 +193,20 @@ export const photographyCategories: PhotographyCategory[] = [
       },
     ],
   },
+];
+
+const categoryOrder: readonly string[] = [
+  "photo-lifestyle",
+  "photo-ecommerce",
+  "photo-social",
+  "photo-campaigns",
+];
+
+export const photographyCategories: PhotographyCategory[] = [
+  ...categoryOrder.flatMap((id) =>
+    rawPhotographyCategories.filter((category) => category.id === id),
+  ),
+  ...rawPhotographyCategories.filter(
+    (category) => !categoryOrder.includes(category.id),
+  ),
 ];
